@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>텔로메라 - 리버스 에이징 스킨케어</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Noto Sans KR', sans-serif; 
+            word-break: keep-all; 
+            background-color: #ffffff;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.22, 1, 0.36, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .bg-gold-gradient { background: linear-gradient(135deg, #a67c00 0%, #bf9b30 50%, #a67c00 100%); }
+        .text-gold { color: #a67c00; }
+        .bg-dark { background-color: #0a0a0a; }
+        
+        .buy-btn { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .buy-btn:hover { transform: translateY(-4px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .detail-btn { transition: all 0.3s ease; border: 1px solid rgba(166, 124, 0, 0.3); color: #a67c00; }
+        .detail-btn:hover { background: rgba(166, 124, 0, 0.05); }
+
+        /* 이미지 컨테이너 스타일 */
+        .img-wrap { width: 100%; border-radius: 1.5rem; overflow: hidden; background-color: #f3f4f6; }
+        .img-wrap img { width: 100%; height: auto; display: block; }
+        
+        .tracking-premium { letter-spacing: 0.2em; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Section 1: Hero (배경 이미지: main_hero.jpg) -->
+    <section class="relative min-h-screen flex flex-col justify-center items-center text-white bg-dark px-6 py-20 text-center">
+        <div class="absolute inset-0 z-0">
+            <img src="images/main_hero.jpg" alt="" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl animate__animated animate__fadeIn">
+            <span class="inline-block border border-white/40 px-6 py-1 text-xs tracking-premium mb-10 font-light">PREMIUM CELL SCIENCE</span>
+            <h1 class="text-5xl md:text-8xl font-black leading-tight mb-8">
+                시간을 되돌리는<br>
+                <span class="text-gold italic">리버스 에이징</span>
+            </h1>
+            <p class="text-lg md:text-2xl font-light mb-12 opacity-80">
+                세포의 생체 시계를 관리하는 유일한 기술<br>
+                텔로메라가 당신의 피부 기적을 완성합니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 2: Pain Point (이미지: pain_point.jpg) -->
+    <section class="py-32 px-6 bg-white">
+        <div class="max-w-6xl mx-auto reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="img-wrap shadow-2xl">
+                    <img src="images/pain_point.jpg" alt="피부 고민">
+                </div>
+                <div class="space-y-12">
+                    <h2 class="text-3xl md:text-5xl font-bold leading-tight">
+                        무너지는 탄력,<br>더 이상 <span class="text-gold">남의 일이 아닙니다</span>
+                    </h2>
+                    <ul class="space-y-6 text-xl text-gray-500 font-light">
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-gold rounded-full"></span> 깊어지는 팔자 주름과 처진 턱선</li>
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-gold rounded-full"></span> 아침 베개 자국이 점심까지 남을 때</li>
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-gold rounded-full"></span> 어떤 크림을 발라도 느껴지는 속건조</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Science (이미지: science_telomere.jpg) -->
+    <section class="py-32 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto reveal text-center lg:text-left">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <div class="w-full lg:w-1/2 img-wrap border border-gray-200 shadow-lg">
+                    <img src="images/science_telomere.jpg" alt="텔로미어 과학">
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <h3 class="text-gold font-bold mb-4 tracking-widest">SCIENCE OF CELL</h3>
+                    <h2 class="text-4xl md:text-6xl font-bold mb-8 leading-tight">노화의 운명을 바꾸는<br>생체 시계, 텔로미어</h2>
+                    <p class="text-lg md:text-xl text-gray-600 font-light leading-relaxed">
+                        세포 수명을 결정하는 염색체 끝단 '텔로미어'. 텔로메라는 이 근본적인 메커니즘에 집중하여 피부 자생력을 세포 수준에서 다시 깨웁니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: USP 1 (이미지: ingredient_certificate.jpg) -->
+    <section class="py-32 px-6 bg-white">
+        <div class="max-w-6xl mx-auto reveal flex flex-col items-center">
+            <h3 class="text-gold font-bold mb-4 tracking-widest text-sm">UNIQUE INGREDIENT</h3>
+            <h2 class="text-4xl md:text-6xl font-bold text-center mb-16">세상에 없던 이름<br>테트라펩타이드-61</h2>
+            <div class="img-wrap max-w-4xl shadow-xl border border-gray-100">
+                <img src="images/ingredient_certificate.jpg" alt="성분 등재 확인서">
+            </div>
+            <p class="mt-12 text-xl text-gray-500 font-light text-center max-w-3xl leading-relaxed">
+                국제화장품성분사전(ICID) 세계 최초 등재 성분. 독자적인 기술력으로 탄생한 혁신 성분이 무너진 피부 밀도를 촘촘하게 채워줍니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 5: USP 2 (이미지: absorption_graph.jpg / absorption_process.jpg) -->
+    <section class="py-32 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <h3 class="text-gold font-bold mb-4 tracking-widest text-sm">ABSORPTION TECH</h3>
+                    <h2 class="text-4xl md:text-6xl font-bold mb-8 leading-tight">압도적 흡수,<br>0.1nm 초미세 공법</h2>
+                    <div class="img-wrap mb-8 bg-white p-6 border border-gray-100 shadow-sm">
+                    
+                    </div>
+                    <p class="text-lg text-gray-600 font-light">유효 성분을 모공의 1/1000 사이즈로 쪼개어 피부 깊숙이 전달합니다.</p>
+                </div>
+                <div class="order-1 lg:order-2 img-wrap shadow-2xl">
+                    <img src="images/absorption_process.jpg" alt="흡수 모식도">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Patent (이미지: plant_selaginella.jpg) -->
+    <section class="py-32 px-6 bg-white">
+        <div class="max-w-5xl mx-auto reveal text-center">
+            <h3 class="text-gold font-bold mb-6 tracking-widest text-sm">NATIONAL PATENT</h3>
+            <h2 class="text-4xl md:text-6xl font-bold mb-16">국가가 보증하는 기술력</h2>
+            <div class="img-wrap shadow-2xl">
+                <img src="images/plant_selaginella.jpg" alt="구실사리 추출물" class="w-full h-auto">
+            </div>
+            <p class="mt-12 text-xl text-gray-600 font-light leading-relaxed max-w-3xl mx-auto">
+                한국생명공학연구원 기술 이전 성분, 희귀 식물 '구실사리' 추출물이 선사하는 경이로운 피부 리셋 경험.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 7: Manufacturer (이미지: general_bio_factory.jpg) -->
+    <section class="py-32 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto reveal">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2">
+                    <h3 class="text-gold font-bold mb-4 tracking-widest text-sm">GLOBAL TRUST</h3>
+                    <h2 class="text-4xl md:text-6xl font-bold mb-8 leading-tight">믿을 수 있는 제조원<br>제너럴바이오</h2>
+                    <p class="text-lg text-gray-600 font-light leading-relaxed mb-10">
+                        전 세계 사회적 기업 최상위 등급 **B Corp 인증**을 획득한 제너럴바이오의 정직한 기술력이 모든 제품에 담겨 있습니다.
+                    </p>
+                </div>
+                <div class="w-full lg:w-1/2 img-wrap shadow-2xl">
+                    <img src="images/general_bio_factory.jpg" alt="제조 시설">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Products (이미지: product_booster.jpg, serum, cream) -->
+    <section class="py-32 px-6 bg-dark text-white">
+        <div class="max-w-7xl mx-auto reveal">
+            <div class="text-center mb-24">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 italic">Reverse Routine</h2>
+                <p class="text-gray-400 text-lg md:text-xl">세포부터 다시 태어나는 3가지 단계</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Booster -->
+                <div class="bg-white/5 p-8 rounded-[3rem] border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="img-wrap mb-10 bg-gray-900 border border-gray-800">
+                            <img src="images/product_booster.jpg" alt="부스터">
+                        </div>
+                        <h4 class="text-2xl font-bold mb-4 text-gold">부스터</h4>
+                        <p class="text-white/60 font-light mb-8">피부 길을 열어주는<br>첫 단계 수분 가이드</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold mb-8">₩57,000</p>
+                        <div class="space-y-3">
+                            <a href="images/detail_booster.jpg" target="_blank" class="detail-btn block w-full py-4 rounded-full text-sm text-center">상세 보기</a>
+                            <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=763&signature=2a8ba4555236ba1c176eec598fa249f57edb40f0e1097908554d855eb22bc90a" class="buy-btn block w-full bg-white text-black py-4 rounded-full font-black text-sm text-center">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Serum -->
+                <div class="bg-white/5 p-8 rounded-[3rem] border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="img-wrap mb-10 bg-gray-900 border border-gray-800">
+                            <img src="images/product_serum.jpg" alt="세럼">
+                        </div>
+                        <h4 class="text-2xl font-bold mb-4 text-gold">세럼</h4>
+                        <p class="text-white/60 font-light mb-8">코어 탄력을 집중 관리하는<br>고농축 핵심 에너지</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold mb-8">₩63,000</p>
+                        <div class="space-y-3">
+                            <a href="images/detail_serum.jpg" target="_blank" class="detail-btn block w-full py-4 rounded-full text-sm text-center">상세 보기</a>
+                            <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=764&signature=2c6138b7718c5ee45702de1a26fddb6d0145339b2a76be3b5d50360e4de9e3e2" class="buy-btn block w-full bg-white text-black py-4 rounded-full font-black text-sm text-center">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cream -->
+                <div class="bg-white/5 p-8 rounded-[3rem] border border-white/5 flex flex-col justify-between">
+                    <div>
+                        <div class="img-wrap mb-10 bg-gray-900 border border-gray-800">
+                            <img src="images/product_cream.jpg" alt="크림">
+                        </div>
+                        <h4 class="text-2xl font-bold mb-4 text-gold">크림</h4>
+                        <p class="text-white/60 font-light mb-8">피부 장벽을 견고하게 잠그는<br>완벽한 탄력 쉴드</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold mb-8">₩78,000</p>
+                        <div class="space-y-3">
+                            <a href="images/detail_cream.jpg" target="_blank" class="detail-btn block w-full py-4 rounded-full text-sm text-center">상세 보기</a>
+                            <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=765&signature=c4b66737220dfa90cc7268838a91e6cc7da0e38f14ab8d17ca163b4923fcd41d" class="buy-btn block w-full bg-white text-black py-4 rounded-full font-black text-sm text-center">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Reviews (이미지: review_01.jpg, review_02.jpg) -->
+    <section class="py-32 px-6 bg-white overflow-hidden">
+        <div class="max-w-6xl mx-auto reveal">
+            <h2 class="text-4xl md:text-6xl font-bold text-center mb-24 italic">Verified Reviews</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="bg-gray-50 p-12 rounded-[3.5rem] flex flex-col md:flex-row gap-8 items-center">
+                    <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg shrink-0">
+                        <img src="images/review_02.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="text-gold text-2xl mb-4">★★★★★</div>
+                        <p class="text-xl font-bold mb-4 text-gray-900">"드디어 정착할 제품을 만났어요"</p>
+                        <p class="text-gray-500 leading-relaxed font-light">일주일 만에 피부 결이 몰라보게 매끈해졌어요. 안색이 맑아지는 게 눈으로 보이니까 계속 쓰게 되네요.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-12 rounded-[3.5rem] flex flex-col md:flex-row gap-8 items-center">
+                    <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg shrink-0">
+                        <img src="images/review_02.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="text-gold text-2xl mb-4">★★★★★</div>
+                        <p class="text-xl font-bold mb-4 text-gray-900">"민감성인데도 너무 편안해요"</p>
+                        <p class="text-gray-500 leading-relaxed font-light">고기능성은 늘 따가웠는데, 텔로메라는 자극 없이 순하게 스며들어요. 다음 날까지 보습이 완벽합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Final CTA (이미지: product_set.jpg) -->
+    <section class="py-32 px-6 bg-gold-gradient text-white text-center overflow-hidden">
+        <div class="max-w-6xl mx-auto reveal">
+            <h2 class="text-5xl md:text-8xl font-black mb-10 tracking-tighter leading-tight">가장 빛나는<br>당신으로의 복귀</h2>
+            
+            <div class="bg-black/30 backdrop-blur-3xl p-10 md:p-20 rounded-[4rem] border border-white/20 inline-block w-full max-w-5xl shadow-2xl">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="w-full lg:w-1/2 img-wrap bg-white/10 border-0">
+                        <img src="images/product_set.jpg" alt="3종 세트">
+                    </div>
+                    <div class="w-full lg:w-1/2 text-left space-y-10">
+                        <div>
+                            <span class="inline-block bg-white text-gold px-6 py-2 rounded-full text-sm font-black tracking-widest uppercase mb-6">Best Value Set</span>
+                            <h3 class="text-4xl md:text-6xl font-black leading-tight mb-2">리버스 루틴 세트</h3>
+                            <p class="text-xl opacity-70">부스터 + 세럼 + 크림 (정품 전구성)</p>
+                        </div>
+                        <div class="py-10 border-y border-white/10">
+                            <p class="text-2xl opacity-60 line-through font-light italic">₩280,000</p>
+                            <p class="text-7xl md:text-8xl font-black tracking-tighter mt-2 italic">₩198,000</p>
+                        </div>
+                        <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=93&signature=e36fb5db6296499cc25991a3eea9f1c7735a7b90f4cc7093636367bc6396d6ae" class="buy-btn block w-full bg-white text-black py-8 rounded-full text-2xl font-black shadow-2xl hover:bg-gray-100 text-center transition-all">
+                            지금 바로 세트 구매하기
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Policy (이미지: cs_policy.jpg) -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto reveal text-center">
+            <a href="images/cs_policy.jpg" target="_blank" class="policy-btn group flex flex-col md:flex-row items-center justify-center gap-6 py-10 px-8 rounded-[3rem] text-gray-700 shadow-sm border border-gray-100 hover:border-gold transition-all duration-300">
+                <div class="bg-gold/10 p-5 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                </div>
+                <div class="text-center md:text-left">
+                    <p class="text-2xl font-bold">배송 / 교환 / 반품 안내</p>
+                    <p class="text-sm text-gray-400 font-medium">정직하고 투명한 운영 원칙을 준수합니다.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer (이미지: general_bio_logo.jpg) -->
+    <footer class="py-32 px-6 bg-gray-50 text-center text-gray-400 text-xs md:text-sm">
+        <div class="mb-12">
+            <img src="images/general_bio_logo.jpg" alt="" class="h-6 mx-auto opacity-30 grayscale">
+        </div>
+        <div class="max-w-3xl mx-auto space-y-3 opacity-60">
+            <p class="font-bold text-gray-800">제조원: 제너럴바이오(주) | 판매원: (주)지쿱</p>
+            <p>상호명: (주)텔로메라 스킨 사이언스 | 대표자: OOO | 사업자등록번호: 000-00-00000</p>
+            <p class="font-light tracking-[0.2em] mt-8 uppercase">© 2024 TELOMERA. Science of Reverse Aging.</p>
+        </div>
+    </footer>
+
+    <script>
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        revealElements.forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
